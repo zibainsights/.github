@@ -27,26 +27,20 @@
 
 ## What we do
 
-**Ask your data**
-
-| | |
+| Ask your data | What you get |
 | --- | --- |
 | **[AI analytics](https://zibainsights.com/features/ai-analytics/)** | Ask in plain English and get the answer with the SQL that produced it. |
 | **[Slack](https://zibainsights.com/integrations/slack/) and [Teams](https://zibainsights.com/integrations/microsoft-teams/)** | Mention Ziba Insights in a channel and get the number and the chart back in the thread. |
 | **[Claude](https://zibainsights.com/integrations/anthropic-claude/) and [ChatGPT](https://zibainsights.com/integrations/openai/)** | Connect your AI assistant to your governed metrics. |
 | **[API and MCP](https://zibainsights.com/mcp/)** | Query the same metrics from your own code, with an audit trail on every call. |
 
-**See your data**
-
-| | |
+| See your data | What you get |
 | --- | --- |
 | **[Dashboards built for you](https://zibainsights.com/use-cases/)** | Month end close, revenue and margin, portfolio KPIs, customer 360 and supply chain. |
 | **[Self serve BI](https://zibainsights.com/features/self-serve-bi/)** | Any team can answer its own questions, with no SQL and no tickets. |
 | **[Embedded analytics](https://zibainsights.com/features/embedded-analytics/)** | Dashboards inside your product, in your brand, with each customer kept to their own rows. |
 
-**Run and look after your data**
-
-| | |
+| Run and look after your data | What you get |
 | --- | --- |
 | **[Data engineering](https://zibainsights.com/contact/?topic=engineering)** | Have data but no dashboards? We build the pipelines and keep the data clean and current. |
 | **[Semantic layer](https://zibainsights.com/features/semantic-layer/)** | Metrics defined once and used by every chart, AI query and export. |
