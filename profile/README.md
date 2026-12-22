@@ -7,9 +7,9 @@
   </a>
 </p>
 
-<h3 align="center">Managed Apache Superset, with AI and a data team behind it.</h3>
+<h3 align="center">Connect every data source once, then ask anything from your dashboards, Slack, Teams, Claude or ChatGPT.</h3>
 
-<p align="center">Connect every data source once, then ask anything from your dashboards, Slack, Teams, Claude or ChatGPT.</p>
+<p align="center">AI analytics, dashboards and data engineering, built and run for you by a data team.</p>
 
 <p align="center">
   <a href="https://zibainsights.com/book/"><img src="https://raw.githubusercontent.com/zibainsights/.github/main/profile/images/book-a-call.svg" alt="Book a free 30 minute call" width="280"></a>
@@ -27,14 +27,36 @@
 
 ## What we do
 
-| Service | What you get |
+**Ask your data**
+
+| | |
 | --- | --- |
-| **[Managed Superset](https://zibainsights.com/features/managed-superset/)** | We host, patch, scale and secure Apache Superset on your own warehouse. |
-| **[AI and text to SQL](https://zibainsights.com/features/ai-analytics/)** | Ask in plain English and get the answer with the SQL that produced it. |
+| **[AI analytics](https://zibainsights.com/features/ai-analytics/)** | Ask in plain English and get the answer with the SQL that produced it. |
+| **[Slack](https://zibainsights.com/integrations/slack/) and [Teams](https://zibainsights.com/integrations/microsoft-teams/)** | Mention Ziba Insights in a channel and get the number and the chart back in the thread. |
+| **[Claude](https://zibainsights.com/integrations/anthropic-claude/) and [ChatGPT](https://zibainsights.com/integrations/openai/)** | Connect your AI assistant to your governed metrics. |
+| **[API and MCP](https://zibainsights.com/mcp/)** | Query the same metrics from your own code, with an audit trail on every call. |
+
+**See your data**
+
+| | |
+| --- | --- |
+| **[Dashboards built for you](https://zibainsights.com/use-cases/)** | Month end close, revenue and margin, portfolio KPIs, customer 360 and supply chain. |
+| **[Self serve BI](https://zibainsights.com/features/self-serve-bi/)** | Any team can answer its own questions, with no SQL and no tickets. |
 | **[Embedded analytics](https://zibainsights.com/features/embedded-analytics/)** | Dashboards inside your product, in your brand, with each customer kept to their own rows. |
+
+**Run and look after your data**
+
+| | |
+| --- | --- |
+| **[Data engineering](https://zibainsights.com/contact/?topic=engineering)** | Have data but no dashboards? We build the pipelines and keep the data clean and current. |
 | **[Semantic layer](https://zibainsights.com/features/semantic-layer/)** | Metrics defined once and used by every chart, AI query and export. |
-| **[API and MCP](https://zibainsights.com/mcp/)** | Claude, ChatGPT or your own code can query your governed metrics, with an audit trail. |
-| **[Consulting and data engineering](https://zibainsights.com/contact/?topic=consulting)** | We tune, upgrade and extend the Superset you already run, or turn raw data into dashboards. Fixed fee per phase. |
+| **[Security and governance](https://zibainsights.com/features/security-governance/)** | SSO, row level security and audit logs. |
+| **[Managed Apache Superset](https://zibainsights.com/features/managed-superset/)** | We host, upgrade, scale and secure it, in our cloud or your own AWS, Azure or Google Cloud account. |
+| **[Superset consulting](https://zibainsights.com/contact/?topic=consulting)** | Already run Superset? We tune, upgrade and extend yours, for a fixed fee per phase. |
+
+## Who we work with
+
+[Private equity](https://zibainsights.com/industries/private-equity/) · [Venture capital](https://zibainsights.com/industries/venture-capital/) · [Financial services](https://zibainsights.com/industries/financial-services/) · [Healthcare](https://zibainsights.com/industries/healthcare/) · [Insurance](https://zibainsights.com/industries/insurance/) · [Manufacturing](https://zibainsights.com/industries/manufacturing/) · [Retail](https://zibainsights.com/industries/retail/)
 
 Works with [50+ databases, warehouses and clouds](https://zibainsights.com/integrations/), including Snowflake, BigQuery, Redshift, Databricks, ClickHouse and PostgreSQL.
 
